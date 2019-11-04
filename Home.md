@@ -1,4 +1,4 @@
-# **Comandi Linux 3A**
+# **Comandi Linux 3A (Sabou-Calabrese)**
 * Per installare un programma devi usare: "apt install ...."
 * htop: mostra i processi in esecuzione del sistema operataivo
 * hmod: cambia i permessi dei file
