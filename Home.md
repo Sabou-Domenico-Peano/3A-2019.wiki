@@ -19,3 +19,30 @@
 * sudo: eseguire comandi come amministratore
 * exit: esce dal ruolo
 ***
+## Shell Script: ##
+Terminale ----> Interprete comandi, interni o esterni
+
+* nano nome.sh: lettura o scrittura di un file .sh(script)
+* source nome.sh: esegue file .sh(script)
+* $"variabile": lettura di ciò che è contenuto dentro la variabile
+
+CICLO/LOOP
+for nome (in parole);do..(comando/i)...;done
+
+ES
+1)for nome in Bianchi Rossi Verdi
+
+   do
+
+    echo $nome
+
+   done
+
+2)for nome in "Mario Bianchi" "Roberto Rossi" "Veronica Verdi"
+
+   do
+
+    echo $nome
+
+   done
+***
