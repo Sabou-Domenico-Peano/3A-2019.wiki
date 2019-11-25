@@ -27,9 +27,11 @@ Terminale ----> Interprete comandi, interni o esterni
 * $"variabile": lettura di ciò che è contenuto dentro la variabile
 
 CICLO/LOOP
+
 for nome (in parole);do..(comando/i)...;done
 
 ES
+
 1)for nome in Bianchi Rossi Verdi
 
    do
