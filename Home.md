@@ -17,7 +17,7 @@
 * cp "....": copia un file
 * mv "....": sposta un file
 * echo $PATH: mostra tutte le cartelle in cui l'interprete dei comandi va a cercare i comandi
-* PATH=$PATH":percorso_file": aggiunge al PATH il percorso citato per cercare i comandi
+* PATH=$PATH":/percorso_file": aggiunge al PATH il percorso citato per cercare i comandi
 * whereis "comando": mostra in quale cartella è localizzato il comando citato
 * sudo: eseguire comandi come amministratore
 * exit: esce dal ruolo
