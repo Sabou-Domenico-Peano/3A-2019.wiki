@@ -31,11 +31,11 @@ Terminale ----> Interprete comandi, interni o esterni
 
 Esercizio 1
 
-`utente@utente ~ $ echo 'nome=Alessandro' >> script.sh`
+`utente@utente ~ $ echo 'nome=Domenico' >> script.sh`
 
 `utente@utente ~ $ cat script.sh `
 
-`nome=Alessandro`
+`nome=Domenico`
 
 `utente@utente ~ $ ls`
 
@@ -45,7 +45,7 @@ Esercizio 1
 
 `utente@utente ~ $ cat script.sh `
 
-`nome=Alessandro`
+`nome=Domenico`
 
 `nato_a=Torino`
 
@@ -53,7 +53,7 @@ Esercizio 1
 
 `utente@utente ~ $ cat script.sh `
 
-`nome=Alessandro`
+`nome=Domenico`
 
 `nato_a=Torino`
 
@@ -63,7 +63,7 @@ Esercizio 1
 
 `utente@utente ~ $ cat script.sh `
 
-`nome=Alessandro`
+`nome=Domenico`
 
 `nato_a=Torino`
 
