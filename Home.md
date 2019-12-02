@@ -98,15 +98,12 @@ ES
 I flussi principali sono:
 
 Tastiera = STD In 
-
            ----->
 
 Schermo =  STD Out
-
            <-----
 
-Schermo =  Err
-
+Schermo =  Err 
            <-----
 
 Ciò che viene generato e visualizzato a schermo(STD out), posso reindirizzarlo in un file, quindi salvarlo in esso
