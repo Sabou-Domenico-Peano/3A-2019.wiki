@@ -1,5 +1,6 @@
 # **Comandi Linux 3A (Sabou-Calabrese)**
 * Per installare un programma devi usare: "apt install ...."
+* sudo apt install figlet ------> figlet "testo": stampa il testo scritto in un carattere più grande
 * htop: mostra i processi in esecuzione del sistema operataivo
 * hmod: cambia i permessi dei file
 * man "....": visualizza il manuale del relativo comando (tra gli apici)
@@ -119,3 +120,13 @@ Per creare un proprio comando, creiamo uno script (my-script.sh), in questo modo
 $PATH è una variabile di sistema
 
 ***
+ ## Comandi di Rete: ##
+ip= InternetProtocol
+nc= NetCat
+
+Client --------> Server
+Server ascolta per possibili client che si vogliono collegare ed il client è la macchina che si collega
+
+nc -l -p "porta"(Server):comando da scrivere nel computer server
+
+nc "ip" "porta"(Client) :comando da scrivere nel computer client
