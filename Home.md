@@ -130,4 +130,4 @@ Server ascolta per possibili client che si vogliono collegare ed il client è la
 
 nc -l -p "porta"(Server):comando da scrivere nel computer server
 
-nc "ip" "porta"(Client) :comando da scrivere nel computer client
+nc "ip" "porta"(Client) :comando da scrivere nel computer client per connetersi al Server
