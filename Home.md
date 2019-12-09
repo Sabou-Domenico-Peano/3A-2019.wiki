@@ -1,6 +1,7 @@
 # **Comandi Linux 3A (Sabou-Calabrese)**
 * Per installare un programma devi usare: "apt install ...."
-* sudo apt install figlet ------> figlet "testo": stampa il testo scritto in un carattere più grande
+* sudo apt install figlet ------> figlet "testo": stampa il testo scritto in un carattere più grande.
+Per usarlo con il comando nc (per connesioni tra server e client) utilizzare il comando: figlet "testo"|nc "ip" "porta"
 * htop: mostra i processi in esecuzione del sistema operataivo
 * hmod: cambia i permessi dei file
 * man "....": visualizza il manuale del relativo comando (tra gli apici)
@@ -19,6 +20,7 @@
 * mv "....": sposta un file
 * echo $PATH: mostra tutte le cartelle in cui l'interprete dei comandi va a cercare i comandi
 * PATH=$PATH":/percorso_file": aggiunge al PATH il percorso citato per cercare i comandi
+* ifconfig: utilizzato per configurare e controllare un'interfaccia di rete da riga di comando
 * whereis "comando": mostra in quale cartella è localizzato il comando citato
 * sudo: eseguire comandi come amministratore
 * exit: esce dal ruolo
@@ -121,13 +123,15 @@ $PATH è una variabile di sistema
 
 ***
  ## Comandi di Rete: ##
-ip= InternetProtocol
+ip= InternetProtocol: è personale per ogni dispositivo
 
 nc= NetCat
+
+porta= 
 
 Client --------> Server
 Server ascolta per possibili client che si vogliono collegare ed il client è la macchina che si collega
 
-nc -l -p "porta"(Server):comando da scrivere nel computer server
+nc -l -p "porta"(Server):comando da scrivere nel computer server per poter far connetere altre macchine(Client)
 
 nc "ip" "porta"(Client) :comando da scrivere nel computer client per connetersi al Server
