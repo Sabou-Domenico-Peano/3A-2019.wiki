@@ -1,4 +1,4 @@
-# **Comandi Linux 3A (Sabou-Calabrese)**
+# **Comandi Linux 3A**
 * Per installare un programma devi usare: "apt install ...."
 * sudo apt install figlet ------> figlet "testo": stampa il testo scritto in un carattere più grande.
 Per usarlo con il comando nc (per connesioni tra server e client) utilizzare il comando: figlet "testo"|nc "ip" "porta"
