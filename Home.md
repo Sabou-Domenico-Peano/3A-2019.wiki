@@ -122,16 +122,3 @@ Per creare un proprio comando, creiamo uno script (my-script.sh), in questo modo
 $PATH è una variabile di sistema
 
 ***
- ## Comandi di Rete: ##
-ip= InternetProtocol: è personale per ogni dispositivo
-
-nc= NetCat
-
-porta= 
-
-Client --------> Server
-Server ascolta per possibili client che si vogliono collegare ed il client è la macchina che si collega
-
-nc -l -p "porta"(Server):comando da scrivere nel computer server per poter far connetere altre macchine(Client)
-
-nc "ip" "porta"(Client) :comando da scrivere nel computer client per connetersi al Server
