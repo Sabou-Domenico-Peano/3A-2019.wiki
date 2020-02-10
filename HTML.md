@@ -32,10 +32,10 @@ Ciò che vede l'utente
 Esistono diversi elementi in HTML:
 * ``<p>..testo..</p>`` Crea un paragrafo
 * ``<h1>..testo..</h1>`` Crea una intestazione, può essere fino ad ``<h6>``
-* ``<a href="..url..">..testo..</a>`` Crea un collegamento ipertestuale sul testo scritto
+* ``<a href="..url..">..testo..</a>`` Crea un collegamento44 ipertestuale sul testo scritto
 * ``<ul>   (a capo)<li>..testo..  (a capo)<li>..testo..`` Crea una lista
 * ``<img src="..url.." alt="..testo.." width="..numero.." height="..numero..">`` Inserisce un'immagine
 * ``<br>`` Crea uno spazio
-* ``<"markup" style="..(width;height;etc..).."> </"markup">`` È un attributo applicabile a tutti i markup
+* ``<"markup" style="..(width;height;display;etc..).."> </"markup">`` È un attributo applicabile a tutti i markup
 
 Attributi: Specifica altre informazioni aggiuntive (esempio  alt:visualizza un testo nel caso l'immagine non venga caricata, width:larghezza dell'immagine, height:altezza dell'immagine)
