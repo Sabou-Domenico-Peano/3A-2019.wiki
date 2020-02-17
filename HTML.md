@@ -37,5 +37,6 @@ Esistono diversi elementi in HTML:
 * ``<img src="..url.." alt="..testo.." width="..numero.." height="..numero..">`` Inserisce un'immagine
 * ``<br>`` Crea uno spazio
 * ``<"markup" style="..(width;height;display;etc..).."> </"markup">`` È un attributo applicabile a tutti i markup
+* ``<button>..testo..</button>`` Aggiunge un bottone
 
 Attributi: Specifica altre informazioni aggiuntive (esempio  alt:visualizza un testo nel caso l'immagine non venga caricata, width:larghezza dell'immagine, height:altezza dell'immagine)
