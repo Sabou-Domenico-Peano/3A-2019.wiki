@@ -6,7 +6,11 @@ Per aggiungere funzioni ad una pagina html bisogna usare l'elemento ``<script>"f
 
 Esempio:
 
-<button onclick="aggiungi()">AGGIUNGI</button>
+
+.
+.
+
+``<button onclick="aggiungi()">Aggiungi</button>``
 
 	<ul id="listaSpesa">
 
@@ -22,16 +26,26 @@ Esempio:
 
 		var ls = document.getElementById('listaSpesa');
 
-		ls.innerHTML += '<li>Nuovo prodotto</li>'
+                var oggetto= prompt("Inserisci un oggetto")
+
+		ls.innerHTML += '<li>' +oggetto+ '</li>';
+
+		oppure
+
+                ls.innerHTML += '<li contentedible="true">Nuovo prodotto</li>';
 
 		//document.getElementById('listaSpesa'); per trovare l'elemento con l'id "listaSpesa"
 
-		//document.getElementById('listaSpesa').innerHTML; per vedere gli elementi all'interno 
-
-                dell'elemento con l'id "listaSpesa"
+		//document.getElementById('listaSpesa').innerHTML; per vedere gli elementi all'interno dell'elemento con l'id "listaSpesa"
 
 		alert("ATTENZIONE ! ! !");
 
 	}
 
 	</script>
+.
+.
+
+Questa funzione inserisce un "Nuovo prodotto" nella lista, modificabile anche [``var ls = document.getElementById('listaSpesa'); ls.innerHTML += '<li contentedible="true">Nuovo prodotto</li>'``] o aggiungere una finestra di dialogo con l'inserimento di un testo [``ls.innerHTML += '<li contentedible="true">Nuovo prodotto</li>';``] e crea una finestra di dialogo con "ATTENZIONE ! ! !"[``alert("ATTENZIONE ! ! !);``]
+
+Nel codice html scritto precedentemente il "+=" serve aggiungere del nuovo testo e conservare ciò che c'era già scritto
