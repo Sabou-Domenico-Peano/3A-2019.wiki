@@ -40,5 +40,3 @@ Esistono diversi elementi in HTML:
 * ``<button>..testo..</button>`` Aggiunge un bottone
 
 Attributi: Specifica altre informazioni aggiuntive (esempio  alt:visualizza un testo nel caso l'immagine non venga caricata, width:larghezza dell'immagine, height:altezza dell'immagine)
-
-![Schema HTML](http://imgur.com/a/yByMsCp)
