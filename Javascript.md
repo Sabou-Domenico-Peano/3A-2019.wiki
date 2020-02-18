@@ -48,4 +48,4 @@ Esempio:
 
 Questa funzione inserisce un "Nuovo prodotto" nella lista, modificabile anche [``var ls = document.getElementById('listaSpesa'); ls.innerHTML += '<li contentedible="true">Nuovo prodotto</li>'``] o aggiungere una finestra di dialogo con l'inserimento di un testo [``ls.innerHTML += '<li contentedible="true">Nuovo prodotto</li>';``] e crea una finestra di dialogo con "ATTENZIONE ! ! !"[``alert("ATTENZIONE ! ! !);``]
 
-Nel codice html scritto precedentemente il "+=" serve aggiungere del nuovo testo e conservare ciò che c'era già scritto
+Nel codice html scritto precedentemente il "+=" serve aggiungere del nuovo testo e conservare ciò che c'era già scritto; invece se abbiamo ci serve insrire più apici come in questo esempio[``+= '<li contentedible="true">Nuovo prodotto</li>';``] possiamo usare i due diversi tipi di apici cioè i singoli apici e i doppi apici;
