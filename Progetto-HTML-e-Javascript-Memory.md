@@ -7,6 +7,7 @@ Quando due carte vengono cliccate due carte si controlla che esse siano uguali e
 
 ### DEFINIZIONI e CODICE
 array = sequenza di di oggetti dello stesso tipo 
+
 oggetto = regione di una memoria allocata
 
 In questo programma sono stati utilizzati diversi e nuovi attributi come:
