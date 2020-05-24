@@ -10,9 +10,9 @@ array = sequenza di di oggetti dello stesso tipo
 oggetto = regione di una memoria allocata
 
 In questo programma sono stati utilizzati diversi e nuovi attributi come:
-* document.querySelector("#element") = Seleziona tutto il documento all'interno dell'elemento sepcificato
+* document.querySelector("#element") = Seleziona tutto il documento all'interno dell'elemento specificato
 * elemento.setAttribute = Imposta il valore di un attributo sull'elemento specificato
-* elemento.addEventListener = imposta una funzione che verrà chiamata ogni volta che l'evento specificato verrà eseguito
-* elemento.removeEventListener
+* elemento.addEventListener = Imposta una funzione che verrà chiamata ogni volta che l'evento specificato verrà eseguito
+* elemento.removeEventListener = Rimuove un evento specificato precedentemente aggiunto
 * elemento.push = Aggiunge uno o più elementi alla fine di un array
 * console.log("messaggio") = Scrive nella console il messaggio specificato, a cui si possono aggiungere variabile per vederne il valore
